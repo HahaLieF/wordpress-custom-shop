@@ -1,0 +1,189 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f9f9f9;
+}
+.shop-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto 80px auto;
+    padding: 0 20px;
+    font-family: 'Arial', sans-serif;
+    background-color: #f9f9f9;
+}
+
+/*------------------------------------------------------
+タイトル
+-------------------------------------------------------*/
+.shop-container h1 {
+   text-align: center;
+   margin-top: 40px;
+}
+/*------------------------------------------------------
+flex(商品検索・カードを見る)
+-------------------------------------------------------*/
+.flex {
+    display: flex;
+    justify-content: center;
+    margin-top: 24px;
+    gap: 40px;
+}
+.flex .search-container #product-search {
+    width: 300px;
+    height: 30px;
+}
+
+
+.flex #cart-link-button {
+    width: 120px;
+    height: 30px;
+    background-color: #ffffe0;
+    font-weight: 600;
+    border-radius: 5px;
+    box-shadow: 0 7px #ffebcd;
+    margin-left: 24px;
+}
+
+.flex #cart-link-button:active {
+    position: relative;
+    top: 5px;
+    box-shadow: none;
+}
+
+
+
+.flex #cart-link-button .button-cashier  {
+    text-decoration: none;
+    color: #000;
+}
+/*------------------------------------------------------
+product-list(商品一覧)
+-------------------------------------------------------*/
+.product-list {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    margin-top: 64px;
+}
+.product-card {
+    text-align: center;
+    margin-bottom: 64px;
+}
+.product-card .product-thumbnail {
+   max-width: 100%;
+   width: 360px;
+   height: 200px;
+   object-fit: cover;
+   border-radius: 8px;
+}
+
+.product-card .product-category {
+    padding-bottom: 16px;
+}
+
+.product-card .increase-button , .product-card .decrease-button {
+    margin-right: 16px;
+    width: 40px;
+    height: 32px;
+    font-weight: 600;
+    border-radius: 5px;
+}
+
+.product-card .increase-button {
+    background-color: #3399ff;
+    box-shadow: 0 7px #003399;
+}
+
+.product-card .increase-button:active {
+    position: relative;
+    top: 5px;
+    box-shadow: none;
+}
+
+.product-card .product-quantity {
+    padding: 8px 16px 0 0;
+}
+
+.product-card .decrease-button {
+    background-color: #eee;
+    box-shadow: 0 7px #bbb;
+}
+
+.product-card .decrease-button:active {
+    position: relative;
+    top: 5px;
+    box-shadow: none;
+}
+
+.product-card .add-to-cart {
+    width: 120px;
+    height: 30px;
+    background-color: #ffff33;
+    font-weight: 600;
+    border-radius: 5px;
+    box-shadow: 0 7px #808000;
+    margin-left: 24px;
+}
+
+.product-card .add-to-cart:active {
+    position: relative;
+    top: 5px;
+    box-shadow: none;
+}
+
+.product-name {
+    text-align: center;
+    font-size: 1.2rem;
+    height: 40px;
+    margin-top: 16px;
+}
+
+#page-nation {
+    text-align: center;
+}
+
+#page-nation .prev-button, 
+#page-nation .next-button {
+    width: 50px;
+    height: 28px;
+    margin: 0 8px;
+
+}
+
+#page-nation span {
+    padding: 0 8px;
+}
+/*------------------------------------------------------
+
+
+SP側レイアウト
+
+-------------------------------------------------------*/
+@media screen and (max-width: 767.98px) {
+/*------------------------------------------------------
+タイトル
+-------------------------------------------------------*/
+    h1 {
+        color: #000;
+        font-size: 1rem;
+        text-align: center;
+        margin: 24px 0;
+    }
+
+    .product-list {
+        grid-template-columns: 1fr;
+        grid-auto-flow: row; /* 縦に配置 */
+    }
+
+/*------------------------------------------------------
+ページネーション
+-------------------------------------------------------*/
+    #page-nation {
+        display: flex;
+        justify-content: center;
+        margin-bottom:64px;
+    }
+
+   
+    
+}

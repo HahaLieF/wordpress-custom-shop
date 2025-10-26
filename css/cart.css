@@ -1,0 +1,231 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f9f9f9;
+}
+
+/* 親：各商品行を 2 カラムにする */
+#cart-list {
+    width: 100%;
+    max-width: 1280px;
+    margin: 80px auto 40px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-top: 1px solid #000;
+    border-bottom: 1px solid #000;
+
+  }
+  
+  /* 左側の“商品情報”はさらに中で 4 列 */
+ .product-li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 0;
+ }
+ .product-li .product-status {
+    display: flex;
+    align-items: center;
+ }
+
+.product-thumbnail { 
+    width: 100px; 
+    height: 100px; 
+    object-fit: cover; 
+    margin-right: 40px;
+}
+
+.product-name-li , .product-pieces-li , .product-sub-price-li {
+    width: 200px;
+}
+
+.product-name-li {
+    margin-right: 40px;
+}
+
+.product-pieces-li {
+    padding-left: 80px;
+}
+
+.button-group {
+    width: 300px;
+    text-align: right;
+}
+
+.button-group .increase-button {
+    margin-right: 16px;
+    width: 40px;
+    height: 32px;
+    font-weight: 600;
+    border-radius: 5px;
+    background-color: #3399ff;
+    box-shadow: 0 7px #003399;
+}
+
+.increase-button:active {
+    position: relative;
+    top: 5px;
+    box-shadow: none;
+}
+
+.button-group .decrease-button {
+    margin-right: 16px;
+    width: 40px;
+    height: 32px;
+    font-weight: 600;
+    border-radius: 5px;
+    background-color: #eee;
+    box-shadow: 0 7px #bbb;
+}
+
+.decrease-button:active {
+    position: relative;
+    top: 5px;
+    box-shadow: none;
+}
+
+.button-group .delete-button {
+    width: 120px;
+    height: 30px;
+    background-color: #ff4500;
+    font-weight: 600;
+    border-radius: 5px;
+    box-shadow: 0 7px #dc143c;
+    margin-left: 24px;
+}
+
+.delete-button:active {
+    position: relative;
+    top: 5px;
+    box-shadow: none;
+}
+
+#subtotal-area {
+    text-align: center;
+    padding-left: 136px;
+    margin-bottom: 40px;
+}
+
+#checkout-area {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+#checkout-area #button-cashier {
+    width: 120px;
+    height: 30px;
+    border-radius: 5px;
+    font-weight: 600;
+    background-color: #ff8856;
+    box-shadow: 0 7px #ff4f02;
+}
+
+#checkout-area #button-cashier:active {
+    position: relative;
+    top: 5px;
+    box-shadow: none;
+}
+
+#checkout-area  #return-index-page-button {
+    width: 120px;
+    height: 30px;
+    border-radius: 5px;
+    font-weight: 600;
+    box-shadow: 0 7px #999;
+}
+
+#checkout-area #return-index-page-button:active {
+    position: relative;
+    top: 5px;
+    box-shadow: none;
+}
+
+/*------------------------------------------------------
+
+
+SP側レイアウト
+
+-------------------------------------------------------*/
+@media screen and (max-width: 767.98px) {
+ /*------------------------------------------------------
+ページタイトル
+-------------------------------------------------------*/
+    h1 {
+        color: #000;
+        font-size: 1rem;
+        text-align: center;
+        margin: 40px 0;
+
+    }
+/*------------------------------------------------------
+検索フォーム
+-------------------------------------------------------*/
+    #product-search {
+        display: none;
+    }
+/*------------------------------------------------------
+cart-list
+-------------------------------------------------------*/
+    #cart-list {
+        margin-top: 0;
+    }
+    .product-li {
+        flex-direction: column;
+    }
+
+    .product-li .product-status {
+        flex-direction: column;
+    }
+
+    .product-li .product-status .product-thumbnail {
+        width: 100%;
+        margin: 0 auto;
+        height: 160px;
+    }
+
+    .product-li .product-status .product-name-li {
+        text-align: center;
+        margin: 16px 0 0 0;
+    }
+
+    .product-li .product-status .product-pieces-li {
+        padding-left: 0;
+        text-align: center;
+    }
+
+    .product-li .product-status .product-sub-price-li {
+        text-align: center;
+    }
+
+    .button-group {
+        width: 180px;
+       justify-content: center;
+        display: flex;
+        flex-wrap: wrap;
+        margin: 16px 0 0 16px;
+    }
+
+    .button-group .delete-button {
+        margin:24px 8px 0 0;
+    }
+
+/*------------------------------------------------------
+subtotal-area
+-------------------------------------------------------*/
+    #subtotal-area {
+        text-align: center;
+        font-size: 24px;
+        padding-left: 0;
+    }
+/*------------------------------------------------------
+checkout-area 
+-------------------------------------------------------*/
+    #checkout-area {
+        margin-bottom: 32px;
+        flex-direction: column;
+        align-items: center;
+    }
+}
